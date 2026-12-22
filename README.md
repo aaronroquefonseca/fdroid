@@ -13,7 +13,7 @@ Source for https://f-droid.aaronroque.biz (index at `/repo`).
 
 1. Add `metadata/<package>.yml`. In the app repo, keep the listing in
    `fastlane/metadata/android/<locale>/` and sync it to `s3://$R2_BUCKET/listings/<package>/`
-   (see MyWhisperMobile's `release.yml`).
+   (see MyWhisper's `android-release.yml`).
 2. Give the app repo the `R2_*` secrets and make its release workflow upload the
    **signed** APK with a unique name, e.g.
    `aws s3 cp app.apk s3://$R2_BUCKET/incoming/<package>-<version>.apk --endpoint-url https://$R2_ACCOUNT_ID.r2.cloudflarestorage.com`.

@@ -20,6 +20,6 @@ AntiFeatures:
       it runs best on low-end phones. All other on-device models are MIT or
       Apache-2.0.
 AuthorName: Aaron Roque
-SourceCode: https://github.com/aaronroquefonseca/MyWhisperMobile
-IssueTracker: https://github.com/aaronroquefonseca/MyWhisperMobile/issues
-Changelog: https://github.com/aaronroquefonseca/MyWhisperMobile/blob/main/CHANGELOG.md
+SourceCode: https://github.com/aaronroquefonseca/MyWhisper
+IssueTracker: https://github.com/aaronroquefonseca/MyWhisper/issues
+Changelog: https://github.com/aaronroquefonseca/MyWhisper/blob/main/apps/android/CHANGELOG.md
