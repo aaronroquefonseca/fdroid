@@ -23,3 +23,5 @@ AuthorName: Aaron Roque
 SourceCode: https://github.com/aaronroquefonseca/MyWhisper
 IssueTracker: https://github.com/aaronroquefonseca/MyWhisper/issues
 Changelog: https://github.com/aaronroquefonseca/MyWhisper/blob/main/apps/android/CHANGELOG.md
+# Only publish APKs signed with the MyWhisper release key.
+AllowedAPKSigningKeys: d6a07f9b8e575307298d282642fc956004235204f1159510ac3e804757a18db0

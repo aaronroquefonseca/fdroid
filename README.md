@@ -11,7 +11,8 @@ Source for https://f-droid.aaronroque.biz (index at `/repo`).
 
 ## Add an app
 
-1. Add `metadata/<package>.yml`. In the app repo, keep the listing in
+1. Add `metadata/<package>.yml` with `AllowedAPKSigningKeys` set to the app's signing
+   certificate SHA-256, so an APK signed by anyone else is never listed. In the app repo, keep the listing in
    `fastlane/metadata/android/<locale>/` and sync it to `s3://$R2_BUCKET/listings/<package>/`
    (see MyWhisper's `android-release.yml`).
 2. Give the app repo the `R2_*` secrets and make its release workflow upload the
